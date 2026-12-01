@@ -1,5 +1,9 @@
 # Extra Icons Change Log
 
+## 2027.1.1 (WIP)
+* the minimal IDE version is now 2026.1.5.2.
+* fix usage of some JetBrains deprecated APIs, improving the compatibility with future IDEs (2027.1+).
+
 ## 2026.1.17 (2026/11/18)
 * support `.claude` folders.
 * support `.junie` folders.
