@@ -3,6 +3,8 @@
 ## 2027.1.1 (WIP)
 * the minimal IDE version is now 2026.1.5.2.
 * fix usage of some JetBrains deprecated APIs, improving the compatibility with future IDEs (2027.1+).
+* update the Privacy Policy. Previous versions of the "Extra" plugins collected a minimal set of anonymous data for a maximum of 31 days. This data was used to determine which versions of the IDEs are in use and to assess whether it is worthwhile to continue supporting older IDE versions. This data collection has now ceased and has been completely removed from all "Extra" plugins as well as from the server-side. I am continuing to collect equivalent data via other free plugins (Battery Status, Icon Viewer 2, and I Love DevToys plugins), which I believe is sufficient.
+* temporarily disable my anti-piracy protections. I know that most dishonest users would never buy a license (or are unable to, whether for a valid reason or not), but I want to give them the chance to try out my plugins for a while. If some of them end up buying a license to support my work, that will be a success. If I notice too much abuse, I’ll reactivate and perhaps enforce my anti-piracy measures.
 
 ## 2026.1.17 (2026/11/18)
 * support `.claude` folders.
