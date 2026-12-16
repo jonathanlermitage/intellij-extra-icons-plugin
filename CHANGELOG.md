@@ -3,6 +3,7 @@
 ## 2026.1.19 (WIP)
 * C# support is now enabled by default on new installations.
 * implement [#246](https://github.com/jonathanlermitage/intellij-extra-icons-plugin/issues/246): add icons for C# `union` types and `closed` record classes.
+* fix tooltips in Settings where HTML tags are displayed as plain text.
 
 ## 2026.1.18 (2026/12/08)
 * the minimal IDE version is now 2026.1.5.2.
