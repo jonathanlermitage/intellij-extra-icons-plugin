@@ -1,6 +1,9 @@
 # Extra Icons Change Log
 
-## 2026.1.19 (WIP)
+## 2027.1 (WIP)
+* implement [#246](https://github.com/jonathanlermitage/intellij-extra-icons-plugin/issues/246): add icons for C# `union` types and `closed` record classes.
+
+## 2026.1.19 (2026/12/21)
 * C# support is now enabled by default on new installations.
 * fix tooltips in Settings where HTML tags were displayed as plain text.
 * some i18n reworks.
