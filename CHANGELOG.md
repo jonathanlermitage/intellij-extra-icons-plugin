@@ -1,7 +1,7 @@
 # Extra Icons Change Log
 
 ## 2027.1 (WIP)
-* implement [#246](https://github.com/jonathanlermitage/intellij-extra-icons-plugin/issues/246): add icons for C# `union` types and `closed` record classes.
+* implement [#246](https://github.com/jonathanlermitage/intellij-extra-icons-plugin/issues/246): add icons for C# `union` types and `closed` classes, partial classes, records, and partial records.
 
 ## 2026.1.19 (2026/12/21)
 * C# support is now enabled by default on new installations.
